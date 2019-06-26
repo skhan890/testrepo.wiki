@@ -1,4 +1,4 @@
-**statnet wiki**
+**`statnet` wiki**
 ============
 _Software tools for the analysis, simulation and visualization of network data._
 ![](https://user-images.githubusercontent.com/15852734/60215636-ea5d4c80-981c-11e9-8179-b0953099c2af.jpg)
