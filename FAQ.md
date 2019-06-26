@@ -1,5 +1,3 @@
-[Include(statnetnav)](Include(statnetnav))
-
 Frequently Asked Questions
 ==========================
 
@@ -32,8 +30,9 @@ A full list of all messages posted to this list is available at
 FAQs with online responses
 --------------------------
 
-1\. How can I interpret the coefficients for a gw\* term (gwdegree,
+1\. How can I interpret the coefficients for a `gw\*` term (gwdegree,
 gw\*sp)?
+
 
 There are two papers that provide the technical details:
 
