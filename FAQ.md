@@ -45,7 +45,8 @@ There are two papers that provide the technical details:
 Some other less technical resources on how to think about interpreting
 the coefficients:
 
--   Notes on interpretation <attachment:gwtermsNotes.txt>
--   Excel worksheet for gwdegree (referenced in the notes above)
-    <attachment:GWDegree.xlsx>
--   Examples illustrating gwesp <attachment:gwespInterpretation.pdf>
+-   [Notes on interpretation ](https://github.com/skhan890/testrepo/files/3332187/gwtermsNotes.txt)
+
+-   [Excel worksheet for gwdegree (referenced in the notes above)](https://github.com/skhan890/testrepo/files/3332185/GWDegree.xlsx)
+
+-    [Examples illustrating gwesp](https://github.com/skhan890/testrepo/files/3332186/gwespInterpretation.pdf)
