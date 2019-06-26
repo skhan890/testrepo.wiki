@@ -20,7 +20,7 @@ package, and necessary for the packages not loaded by statnet.
 
 You should pick the approach best suited to your needs.
 
-##Current versions
+## Current versions
 ----------------
 
 All of the packages will be installed from CRAN.
@@ -34,7 +34,7 @@ CRAN for the most recent versions of the
 \[<http://cran.r-project.org/web/packages/statnet/index.html> statnet\]
 software or run \`\`\`update.packages()\`\`\` in your R terminal.
 
-##statnet Components
+## statnet Components
 ------------------
 
 ```statnet``` is a suite of software packages that implement a
@@ -47,7 +47,7 @@ Alternatively, users can install individual packages like
 ```ergm``` if desired, and only the dependencies associated with
 that package will be installed.
 
-##Installation instructions
+## Installation instructions
 -------------------------
 
 ```statnet``` will run in any environment that supports R ,
