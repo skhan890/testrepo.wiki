@@ -6,5 +6,5 @@
   - [Resources](Resources)
   - [FAQ](FAQ)
   - [License and attribution](Citing)
-    -[License for statnet](Citing)
-    -[Citations](Citing)
+    - [License for statnet](Citing)
+    - [Citations](Citing)
