@@ -1,15 +1,15 @@
 [Include(statnetnav)](Include(statnetnav))
 
-\'\'\'statnet\'\'\' installation
+```statnet``` installation
 ================================
 
-Technically \'\'\'statnet\'\'\' is a suite of \'\'\'R\'\'\' packages
+Technically ```statnet``` is a suite of ```R``` packages
 that perform a wide range of data management, visualization, descriptive
 and statistical network analysis tasks. The number of packages in the
 suite is continuing to grow, providing access to new methodology as we
 develop it. There are two basic approaches to installing the software:
 
-1\. Via the \'\'\'statnet\'\'\' R meta-package: This provides a simple
+1\. Via the ```statnet``` R meta-package: This provides a simple
 one-step approach to installing the core packages in the statnet suite,
 and their dependencies. It is a convenient approach, especially for
 beginners.
@@ -20,7 +20,7 @@ package, and necessary for the packages not loaded by statnet.
 
 You should pick the approach best suited to your needs.
 
-Current versions
+##Current versions
 ----------------
 
 All of the packages will be installed from CRAN.
@@ -34,31 +34,31 @@ CRAN for the most recent versions of the
 \[<http://cran.r-project.org/web/packages/statnet/index.html> statnet\]
 software or run \`\`\`update.packages()\`\`\` in your R terminal.
 
-statnet Components
+##statnet Components
 ------------------
 
-\'\'\'statnet\'\'\' is a suite of software packages that implement a
+```statnet``` is a suite of software packages that implement a
 range of network modeling tools. Installing the package
 \[<http://cran.r-project.org/web/packages/statnet/index.html> statnet\]
 from CRAN will automatically install all of the main packages in the
-\'\'\'statnet\'\'\' suite (see the \"Depends\" list
+```statnet``` suite (see the \"Depends\" list
 \[<http://cran.r-project.org/web/packages/statnet/index.html> here\]).
 Alternatively, users can install individual packages like
-\'\'\'ergm\'\'\' if desired, and only the dependencies associated with
+```ergm``` if desired, and only the dependencies associated with
 that package will be installed.
 
-Installation instructions
+##Installation instructions
 -------------------------
 
-\'\'\'statnet\'\'\' will run in any environment that supports R ,
+```statnet``` will run in any environment that supports R ,
 including Windows, Linux and Macintosh machines.
 
-Obtaining the current version of \'\'\'statnet\'\'\' involves two main
+Obtaining the current version of ```statnet``` involves two main
 steps: downloading R, and then installing the statnet package within R.
 If you already have the current version of R you can skip Step 1 of the
 instructions. Those with older versions of R are asked to follow Step 1
 in order to update, as both access to and functionality of
-\'\'\'statnet\'\'\' may otherwise be impaired.
+```statnet``` may otherwise be impaired.
 
 -   IF YOU ARE PLANNING TO ATTEND A SUNBELT WORKSHOP YOU SHOULD ALSO
     INSTALL R-STUDIO. We use R-studio for teaching.
@@ -83,13 +83,13 @@ instructions for installation.
 
 The most current version of the statnet package is found in the
 \`\`\`statnet\`\`\` public repository. a. Open R b. Install
-\'\'\'statnet\'\'\' At the R cursor \>, type:
+```statnet``` At the R cursor \>, type:
 
 \`\`\`install.packages(\'statnet\')\`\`\`
 
-c\. Open the \'\'\'statnet\'\'\' libraries At the R cursor \>, type:
+c\. Open the ```statnet``` libraries At the R cursor \>, type:
 \`\`\` library(\'statnet\') \`\`\` Now, and in the future, you can
-update \'\'\'statnet\'\'\' at any point. To do this, at the R cursor,
+update ```statnet``` at any point. To do this, at the R cursor,
 type: \`\`\` update.packages(\'statnet\') \`\`\` Or, if our public
 repository has a more recent version you want to install, type: \`\`\`
 update.packages(repos=\'<http://statnet.org>\') \`\`\` Follow the
@@ -98,24 +98,24 @@ recommend saying yes. The first choice provided is to install all the
 required and optional packages.
 
 (Note: If you receive an error when attempting to download
-\'\'\'statnet\'\'\' this may indicate that your installation of R is out
+```statnet``` this may indicate that your installation of R is out
 of date. However, you can still manually install the primary packages
 used for these workshops \-- network, ergm, relevent and sna separately
 if you wish. Just follow the instructions for supplemental packages,
-below, substituting the names of the desired \'\'\'statnet\'\'\'
+below, substituting the names of the desired ```statnet```
 packages where relevant.)
 
-Instructions for installing the \'\'\'ndtv\'\'\' package and its non-R
+Instructions for installing the ```ndtv``` package and its non-R
 dependencies are on the [ndtvInstallation](ndtvInstallation) page.
 
-### Step 3.  Join the \'\'\'statnet\'\'\' Community:
+### Step 3.  Join the ```statnet``` Community:
 
-We have set up a message board for \'\'\'statnet\'\'\' users to:
+We have set up a message board for ```statnet``` users to:
 
--   get help from the \'\'\'statnet\'\'\' development team (and other
+-   get help from the ```statnet``` development team (and other
     users)
 -   post questions and ideas to other users
--   be informed about \'\'\'statnet\'\'\'updates
+-   be informed about ```statnet```updates
 -   learn about bugs (and bug fixes)
 
 Information about joining the list is available at
@@ -129,7 +129,7 @@ A full history of all messages posted to this list is available at
 
 ### Step 4.  Getting Started With ERGMs - a tutorial:
 
-If you are not planning on attending one of the \'\'\'statnet\'\'\'
+If you are not planning on attending one of the ```statnet```
 workshops, a good way to get started is to work through Steve
 Goodreau\'s excellent step-by-step \[<http://www.jstatsoft.org/v24/i09/>
 statnet tutorial\].

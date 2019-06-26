@@ -1,28 +1,23 @@
-[Include(statnetnav)](Include(statnetnav))
-
-statnet wiki
+**statnet wiki**
 ============
-
-[Image(https://statnet.csde.washington.edu/images/links.jpg, right)](Image(https://statnet.csde.washington.edu/images/links.jpg, right))
-\'\'Software tools for the analysis, simulation and visualization of
-network data.\'\'
+_Software tools for the analysis, simulation and visualization of network data._
+![](https://user-images.githubusercontent.com/15852734/60215636-ea5d4c80-981c-11e9-8179-b0953099c2af.jpg)
 
 Introduction
 ------------
 
-\'\'\'statnet\'\'\' is a suite of software packages for network analysis
+```statnet``` is a suite of software packages for network analysis
 that implement recent advances in the statistical modeling of networks.
 The analytic framework is based on Exponential family Random Graph
-Models (ergm). \'\'\'statnet\'\'\' provides a comprehensive framework
+Models (ergm). ```statnet``` provides a comprehensive framework
 for ergm-based network modeling, including tools for model estimation,
 model evaluation, model-based network simulation, and network
 visualization. The statistical modeling capabilities of
-\'\'\'statnet\'\'\' include cross-sectional and temporal/dynamic
+```statnet``` include cross-sectional and temporal/dynamic
 modeling, latent space and latent cluster models, and models for
 valued/ranked/signed ties. The packages are written in a combination of
 (the open-source statistical language) R and (ANSI standard) C, and are
-called from the R command line (\[<http://www.r-project.org>
-www.r-project.org\]), or from our new shiny app \'\'\'statnetWeb\'\'\'
+called from the R command line [http://www.r-project.org](http://www.r-project.org), or from our new shiny app ```statnetWeb```
 (more on that below in the News section).
 
 News
@@ -30,17 +25,17 @@ News
 
 -   We have begun placing workshop resources on GitHub, making it easy
     to check out the latest version and stay current. For more
-    information, see <https://github.com/statnet/Workshops/wiki>!
+    information, see [Our Workshops Wiki](https://github.com/statnet/Workshops/wiki)!
 
 <!-- -->
 
--   We have a new GUI for \'\'\'statnet\'\'\' that runs in a browser
+-   We have a new GUI for ```statnet``` that runs in a browser
     window (based on RShiny, for those who have been following that
-    app). It\'s called \'\'\'statnetWeb\'\'\'. The point-and-click
+    app). It\'s called ```statnetWeb```. The point-and-click
     functionality is great for newbies (and thus for teachers), but even
     old hands will find the interface useful for simple analyses. If you
     are interested in this simple but powerful GUI for statnet, details
-    and information can be found on the \[wiki:statnetWeb statnetWeb\]
+    and information can be found on the [statnetWeb](statnetWeb)
     wiki page.
 
 <!-- -->
@@ -48,7 +43,7 @@ News
 -   The core packages were updated in March 2016 on CRAN (details on the
     \[wiki:StatnetComponents component packages\] and
     \[wiki:Installation installation instructions\]). The
-    \'\'\'SNA\'\'\' package was updated in July 2016.
+    ```SNA``` package was updated in July 2016.
 
 Tutorials
 ---------
@@ -70,32 +65,33 @@ for valued/signed/rank tie data, Using ERGMs with egocentrically sampled
 network data, Dynamic network visualization, and others.
 
 -   Materials from the most recent Sunbelt workshops can be found
-    \'\'\'\[wiki:Sunbelt2018 here\]\'\'\'.
+    ```\[wiki:Sunbelt2018 here\]```.
 -   Materials from the 2016 Sunbelt workshops can be found
-    \'\'\'\[wiki:Sunbelt2016 here\]\'\'\'.
+    ```\[wiki:Sunbelt2016 here\]```.
 -   Materials from the 2014 EUSN meeting can be found here
-    \'\'\'\[wiki:EUSN2014 here\]\'\'\'.
+    ```\[wiki:EUSN2014 here\]```.
 
 ### Tutorials from our longer workshops
 
-\'\'\'Network Modeling for Epidemics\'\'\' We teach a weeklong workshop
+```Network Modeling for Epidemics``` We teach a week long workshop
 on using the statnet tools for modeling epidemics on dynamic networks
 (stochastic network epidemic models). The materials from the most recent
-workshop can be found online \'\'\'\[<http://statnet.github.io/nme>
-here\]\'\'\'.
+workshop can be found online [here.](http://statnet.github.io/nme)
 
-\[\[Installation\]\]
+[Installation](Installation)
 --------------------
 
 Instructions on how to install and use the statnet packages and the R
 program.
 
--   \[wiki:Installation\#Currentversion Current Version Information\]
+-   [Current Version Information](Installation\#Currentversion)
 -   \[wiki:Installation\#Installationinstructions Installation
     Instructions\]
+-   [Installation Instructions](Installation\#Installation instructions)
 -   \[wiki:StatnetComponents statnet Components\]
 
-\[\[Resources\]\]
+
+[Resources](Resources)
 -----------------
 
 Didactic publications, tutorials used at our training workshops, and
@@ -107,12 +103,12 @@ bibliography.
     User\'s Guide\]: JoSS publications on the statistical theory and
     software in statnet
 -   \[wiki:Resources\#TrainingWorkshopMaterials Workshop materials\] The
-    most up-to-date tutorials for using \'\'\'statnet\'\'\' packages.
+    most up-to-date tutorials for using ```statnet``` packages.
 -   \[wiki:WorkshopArchive Older training workshop materials\]
 -   \[wiki:StatnetPapers Papers that use statnet\]
 -   \[wiki:Resources\#OtherLinks Other links\]
 
-\[\[FrequentlyAskedQuestions\|Frequently Asked Questions\]\]
+[Frequently Asked Questions](FAQ)
 ------------------------------------------------------------
 
 Looking for help? This is the place. Instructions for joining the
@@ -122,7 +118,7 @@ statnet users group.
     information\]
 -   Topics
 
-\[\[License and attribution\]\]
+[License and attribution](Citing)
 -------------------------------
 
 If you use statnet, please cite it. All the
