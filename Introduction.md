@@ -31,7 +31,7 @@ News
 
 -   We have a new GUI for ```statnet``` that runs in a browser
     window (based on RShiny, for those who have been following that
-    app). It\'s called ```statnetWeb```. The point-and-click
+    app). It's called ```statnetWeb```. The point-and-click
     functionality is great for newbies (and thus for teachers), but even
     old hands will find the interface useful for simple analyses. If you
     are interested in this simple but powerful GUI for statnet, details
@@ -122,12 +122,8 @@ statnet users group.
 -------------------------------
 
 If you use statnet, please cite it. All the
-[citation information](citation information) you need can be found here.
+[citation information](Citing) you need can be found at this link.
 
--   \[<http://csde.washington.edu/statnet/attribution> License and
-    source code attribution requirements\]
--   \[<http://csde.washington.edu/statnet/about_us.shtml> statnet
-    Development Team\]
 
 \[\[DeveloperInfo\|Developer Information\]\]
 --------------------------------------------
@@ -151,5 +147,3 @@ Network Modeling Group Meeting at University of Washington
 
 \[<https://statnet.csde.washington.edu/trac/wiki/NMG> NMG Meeting
 Agenda\]
-
-\-\-\-\--

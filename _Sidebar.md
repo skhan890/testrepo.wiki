@@ -5,4 +5,6 @@
   - [Repository](Repository)
   - [Resources](Resources)
   - [FAQ](FAQ)
-  - [Citing](Citing)
+  - [License and attribution](Citing)
+    -[License for statnet](Citing)
+    -[Citations](Citing)
