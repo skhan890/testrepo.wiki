@@ -38,12 +38,6 @@ called from the R command line [http://www.r-project.org](http://www.r-project.o
     and information can be found on the [statnetWeb](statnetWeb)
     wiki page.
 
-<!-- -->
-
--   The core packages were updated in March 2016 on CRAN (details on the
-    \[wiki:StatnetComponents component packages\] and
-    \[wiki:Installation installation instructions\]). The
-    ```SNA``` package was updated in July 2016.
 
 🐾Tutorials
 ---------
@@ -82,13 +76,7 @@ workshop can be found online [here.](http://statnet.github.io/nme)
 --------------------
 
 Instructions on how to install and use the statnet packages and the R
-program.
-
--   [Current Version Information](Installation\#Currentversion)
--   \[wiki:Installation\#Installationinstructions Installation
-    Instructions\]
--   [Installation Instructions](Installation\#Installation instructions)
--   \[wiki:StatnetComponents statnet Components\]
+program can be found on the current [Workshops install guide](https://github.com/statnet/Workshops/wiki/1.-Software-Installation-Instructions).
 
 
 📜[Resources](Resources)
@@ -131,8 +119,6 @@ If you use statnet, please cite it. All the
 The DeveloperInfo page has links to specs and information about source
 code processes.
 
--   \[wiki:BuildingPackage Building and installing a component package\]
-    (Windows)
 -   StatnetRepository info about public and preview R package
     repositories
 -   \[wiki:windowspackage Building custom ergm terms with RStudio,
