@@ -1,6 +1,4 @@
-[Include(statnetnav)](Include(statnetnav))
-
-```statnet``` installation
+💾 ```statnet``` installation
 ================================
 
 Technically ```statnet``` is a suite of ```R``` packages
@@ -21,7 +19,6 @@ package, and necessary for the packages not loaded by statnet.
 You should pick the approach best suited to your needs.
 
 ## Current versions
-----------------
 
 All of the packages will be installed from CRAN.
 
@@ -35,7 +32,6 @@ CRAN for the most recent versions of the
 software or run \`\`\`update.packages()\`\`\` in your R terminal.
 
 ## statnet Components
-------------------
 
 ```statnet``` is a suite of software packages that implement a
 range of network modeling tools. Installing the package
@@ -48,7 +44,6 @@ Alternatively, users can install individual packages like
 that package will be installed.
 
 ## Installation instructions
--------------------------
 
 ```statnet``` will run in any environment that supports R ,
 including Windows, Linux and Macintosh machines.
@@ -63,7 +58,7 @@ in order to update, as both access to and functionality of
 -   IF YOU ARE PLANNING TO ATTEND A SUNBELT WORKSHOP YOU SHOULD ALSO
     INSTALL R-STUDIO. We use R-studio for teaching.
 
-### Step 1a.  Downloading R:
+### 📌 Step 1a.  Downloading R:
 
 a\. Go to <http://cran.r-project.org/> b. From the \"Download and Install
 R\" section, select the link for your operating system. Follow the
@@ -72,14 +67,14 @@ the base distribution, not the contributed packages. c. Once you have
 downloaded the installation file, follow the instructions for
 installation.
 
-### Step 1b.  FOR WORKSHOP ATTENDEES:  Downloading Rstudio :
+### 📌 Step 1b.  FOR WORKSHOP ATTENDEES:  Downloading Rstudio :
 
 a\. Go to <http://www.rstudio.com/products/rstudio/download/>. b.
 Download the free version of RStudio Desktop appropriate for your
 platform. c. Once you have downloaded the installation file, follow the
 instructions for installation.
 
-### Step 2.  Downloading and installing \`\`\`statnet\`\`\`:
+### 📌 Step 2.  Downloading and installing \`\`\`statnet\`\`\`:
 
 The most current version of the statnet package is found in the
 \`\`\`statnet\`\`\` public repository. a. Open R b. Install
@@ -87,35 +82,35 @@ The most current version of the statnet package is found in the
 
 \`\`\`install.packages(\'statnet\')\`\`\`
 
-c\. Open the ```statnet``` libraries At the R cursor \>, type:
+c\. Open the `statnet` libraries At the R cursor \>, type:
 \`\`\` library(\'statnet\') \`\`\` Now, and in the future, you can
-update ```statnet``` at any point. To do this, at the R cursor,
-type: \`\`\` update.packages(\'statnet\') \`\`\` Or, if our public
-repository has a more recent version you want to install, type: \`\`\`
-update.packages(repos=\'<http://statnet.org>\') \`\`\` Follow the
+update `statnet` at any point. To do this, at the R cursor,
+type: `update.packages('statnet')` Or, if our public
+repository has a more recent version you want to install, type: `
+update.packages(repos='<http://statnet.org>')` Follow the
 directions; feel free to say no to any optional packages, although we
 recommend saying yes. The first choice provided is to install all the
 required and optional packages.
 
 (Note: If you receive an error when attempting to download
-```statnet``` this may indicate that your installation of R is out
+`statnet` this may indicate that your installation of R is out
 of date. However, you can still manually install the primary packages
-used for these workshops \-- network, ergm, relevent and sna separately
+used for these workshops network, ergm, relevent and sna separately
 if you wish. Just follow the instructions for supplemental packages,
-below, substituting the names of the desired ```statnet```
+below, substituting the names of the desired `statnet`
 packages where relevant.)
 
-Instructions for installing the ```ndtv``` package and its non-R
+Instructions for installing the `ndtv` package and its non-R
 dependencies are on the [ndtvInstallation](ndtvInstallation) page.
 
-### Step 3.  Join the ```statnet``` Community:
+### 📌 Step 3.  Join the `statnet` Community:
 
-We have set up a message board for ```statnet``` users to:
+We have set up a message board for `statnet` users to:
 
--   get help from the ```statnet``` development team (and other
+-   get help from the `statnet` development team (and other
     users)
 -   post questions and ideas to other users
--   be informed about ```statnet```updates
+-   be informed about `statnet`updates
 -   learn about bugs (and bug fixes)
 
 Information about joining the list is available at
@@ -127,9 +122,9 @@ to statnet\_help at u.washington.edu
 A full history of all messages posted to this list is available at
 <https://mailman.u.washington.edu/mailman/private/statnet_help/>
 
-### Step 4.  Getting Started With ERGMs - a tutorial:
+### 📌 Step 4.  Getting Started With ERGMs - a tutorial:
 
-If you are not planning on attending one of the ```statnet```
+If you are not planning on attending one of the `statnet`
 workshops, a good way to get started is to work through Steve
 Goodreau\'s excellent step-by-step \[<http://www.jstatsoft.org/v24/i09/>
 statnet tutorial\].
