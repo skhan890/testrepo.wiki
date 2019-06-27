@@ -1,9 +1,9 @@
-**`statnet` wiki**
-============
-_Software tools for the analysis, simulation and visualization of network data._
-![](https://user-images.githubusercontent.com/15852734/60215636-ea5d4c80-981c-11e9-8179-b0953099c2af.jpg)
+# ![](https://user-images.githubusercontent.com/15852734/60278481-635bb300-98b4-11e9-942f-9481624ba97d.png) ![](https://user-images.githubusercontent.com/15852734/60215636-ea5d4c80-981c-11e9-8179-b0953099c2af.jpg)
 
-Introduction
+>_Software tools for the analysis, simulation and visualization of network data._ 
+
+
+🔰 Introduction
 ------------
 
 ```statnet``` is a suite of software packages for network analysis
@@ -20,7 +20,7 @@ valued/ranked/signed ties. The packages are written in a combination of
 called from the R command line [http://www.r-project.org](http://www.r-project.org), or from our new shiny app ```statnetWeb```
 (more on that below in the News section).
 
-News
+📰 News
 ----
 
 -   We have begun placing workshop resources on GitHub, making it easy
@@ -45,7 +45,7 @@ News
     \[wiki:Installation installation instructions\]). The
     ```SNA``` package was updated in July 2016.
 
-Tutorials
+🐾Tutorials
 ---------
 
 Our tutorials are updated each year, typically as we prepare to teach
@@ -78,7 +78,7 @@ on using the statnet tools for modeling epidemics on dynamic networks
 (stochastic network epidemic models). The materials from the most recent
 workshop can be found online [here.](http://statnet.github.io/nme)
 
-[Installation](Installation)
+💾[Installation](Installation)
 --------------------
 
 Instructions on how to install and use the statnet packages and the R
@@ -91,7 +91,7 @@ program.
 -   \[wiki:StatnetComponents statnet Components\]
 
 
-[Resources](Resources)
+📜[Resources](Resources)
 -----------------
 
 Didactic publications, tutorials used at our training workshops, and
@@ -108,7 +108,7 @@ bibliography.
 -   \[wiki:StatnetPapers Papers that use statnet\]
 -   \[wiki:Resources\#OtherLinks Other links\]
 
-[Frequently Asked Questions](FAQ)
+🔨[Frequently Asked Questions](FAQ)
 ------------------------------------------------------------
 
 Looking for help? This is the place. Instructions for joining the
@@ -118,7 +118,7 @@ statnet users group.
     information\]
 -   Topics
 
-[License and attribution](Citing)
+🚀 [License and attribution](Citing)
 -------------------------------
 
 If you use statnet, please cite it. All the
@@ -141,6 +141,11 @@ code processes.
     instructions\]
 -   \[wiki:linuxpackage Building custom ergm terms with RStudio, Linux
     instructions\]
+
+## 💬 Contributing
+* [Code of Conduct](x)
+* [Contributing guideline](x)
+* [Commit convention](x)
 
 Network Modeling Group Meeting at University of Washington
 ----------------------------------------------------------
