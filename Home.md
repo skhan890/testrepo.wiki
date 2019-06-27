@@ -23,7 +23,7 @@ called from the R command line [http://www.r-project.org](http://www.r-project.o
 📰 News
 ----
 
--  Congratulations to the `statnet` dev team for winning the William D. Richards, Jr. Software Award!
+-  Congratulations to the `statnet` dev team for winning the INSNA 2019 William D. Richards, Jr. Software Award!
 
 <!-- -->
 -   We have begun placing workshop resources on GitHub, making it easy
