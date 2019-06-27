@@ -26,7 +26,7 @@ With `statnetWeb` you can:
 
 ### Accessing `statnetWeb` 
 
-There are two ways to interact with the application. [BR](BR)
+There are two ways to interact with the application.
 
 -   On the shinyapps.io server:
     https://statnet.shinyapps.io/statnetWeb
