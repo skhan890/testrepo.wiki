@@ -58,12 +58,7 @@ Latent Space and Latent Class analysis for networks, Network Analysis
 for valued/signed/rank tie data, Using ERGMs with egocentrically sampled
 network data, Dynamic network visualization, and others.
 
--   Materials from the most recent Sunbelt workshops can be found
-    ```\[wiki:Sunbelt2018 here\]```.
--   Materials from the 2016 Sunbelt workshops can be found
-    ```\[wiki:Sunbelt2016 here\]```.
--   Materials from the 2014 EUSN meeting can be found here
-    ```\[wiki:EUSN2014 here\]```.
+-   Materials from the most recent Sunbelt workshops can be found [here](https://github.com/statnet/Workshops/wiki).
 
 ### Tutorials from our longer workshops
 
