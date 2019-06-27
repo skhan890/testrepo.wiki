@@ -1,6 +1,6 @@
 - statnet
 
-  - [Introduction](Introduction)
+  - [Introduction](Home)
   - [Installation](Installation)
   - [Repository](Repository)
   - [Resources](Resources)
