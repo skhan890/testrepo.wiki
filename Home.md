@@ -50,59 +50,6 @@ Instructions on how to install and use the statnet packages and the R
 program can be found on the current [Workshops install guide](https://github.com/statnet/Workshops/wiki/1.-Software-Installation-Instructions).
 
 
-📜[Resources](Resources)
------------------
-
-Didactic publications, tutorials used at our training workshops, and
-other workshop presentations that provide an overview of the statistical
-models and software, some example analyses, a glossary of terms and a
-bibliography.
-
--   \[wiki:Resources\#statnetUsersGuide:JoSSpapersonstatnet statnet
-    User\'s Guide\]: JoSS publications on the statistical theory and
-    software in statnet
--   \[wiki:Resources\#TrainingWorkshopMaterials Workshop materials\] The
-    most up-to-date tutorials for using ```statnet``` packages.
--   \[wiki:WorkshopArchive Older training workshop materials\]
--   \[wiki:StatnetPapers Papers that use statnet\]
--   \[wiki:Resources\#OtherLinks Other links\]
-
-🔨[Frequently Asked Questions](FAQ)
-------------------------------------------------------------
-
-Looking for help? This is the place. Instructions for joining the
-statnet users group.
-
--   \[wiki:FrequentlyAskedQuestions\#statnetusersgroup Users group
-    information\]
--   Topics
-
-🚀 [License and attribution](Citing)
--------------------------------
-
-If you use statnet, please cite it. All the
-[citation information](Citing) you need can be found at this link.
-
-
-\[\[DeveloperInfo\|Developer Information\]\]
---------------------------------------------
-
-The DeveloperInfo page has links to specs and information about source
-code processes.
-
--   StatnetRepository info about public and preview R package
-    repositories
--   \[wiki:windowspackage Building custom ergm terms with RStudio,
-    Windows instructions\]
--   \[wiki:macpackage Building custom ergm terms with RStudio, Mac
-    instructions\]
--   \[wiki:linuxpackage Building custom ergm terms with RStudio, Linux
-    instructions\]
-
-## 💬 Contributing
-* [Code of Conduct](x)
-* [Contributing guideline](x)
-* [Commit convention](x)
 
 Network Modeling Group Meeting at University of Washington
 ----------------------------------------------------------
