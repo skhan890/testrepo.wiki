@@ -1,7 +1,7 @@
 - [Introduction](Home)
 - [Tutorials](Tutorials)
 - [Repository](Repository)
-- [Resources](Resources)
+- [Glossary](Glossary)
 - [FAQ](FAQ)
 - [License and attribution](Citing)
   - [License for statnet](Citing)
