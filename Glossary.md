@@ -15,7 +15,7 @@
 |------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | Dyad independence                                          | assumes that dyads are independent of one another; the model includes edge and reciprocity parameters, and possibly also node or dyad attributes. |
 | p1 models (Holland and Leinhardt)                          | an early dyad independence model, including popularity and expansiveness effects.                                                                 |
-| p2 model                                                   | elaboration of p1 model, where popularity and expansiveness effects are random, and independent variables may be used to predict ties.            |
+| p2 model                                                   | elaboration of _p1_ model, where popularity and expansiveness effects are random, and independent variables may be used to predict ties.            |
 | Simple random graphs, Bernoulli graphs, Erdos-Renyi graphs | assume that edges are independent of one another and are observed with a given probability.                                                       |
 
 # Markov random graph models
