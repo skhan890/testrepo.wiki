@@ -43,13 +43,6 @@ called from the R command line [http://www.r-project.org](http://www.r-project.o
 
 
 
-💾[Installation](Installation)
---------------------
-
-Instructions on how to install and use the statnet packages and the R
-program can be found on the current [Workshops install guide](https://github.com/statnet/Workshops/wiki/1.-Software-Installation-Instructions).
-
-
 
 Network Modeling Group Meeting at University of Washington
 ----------------------------------------------------------
