@@ -1,6 +1,3 @@
-🐾Tutorials
----------
-
 Our tutorials are updated each year, typically as we prepare to teach
 workshops. We are in the process of reorganizing this wiki and the
 tutorial archive to improve accessibility. The entry point to the
