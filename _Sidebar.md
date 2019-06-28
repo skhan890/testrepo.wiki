@@ -1,5 +1,5 @@
 - [Introduction](Home)
-- [Installation](https://github.com/statnet/Workshops/wiki/1.-Software-Installation-Instructions)
+- [Tutorials](Tutorials)
 - [Repository](Repository)
 - [Resources](Resources)
 - [FAQ](FAQ)
