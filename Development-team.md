@@ -1,4 +1,7 @@
-The statnet development team is an collaborative interdisciplinary group of faculty from several universities. We have worked together since 2000 developing the software tools for `statnet`. Multiple funding sources (listed below) have and continue to support this project. 
+The statnet development team is an collaborative interdisciplinary group of faculty from several universities. We have worked together since 2000 developing the software tools for `statnet`. 
+
+Multiple funding sources (listed below) have and continue to support this project. 
+
 
 ***
 <img align="right" width="95" height="120" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/morris.jpg"> 
@@ -31,7 +34,7 @@ The statnet development team is an collaborative interdisciplinary group of facu
 <br><br>
 
 ***
-*
+
 <br><br>
 
 <img align="right" width="95" height="115" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/goodreau.jpg"> 
@@ -42,11 +45,9 @@ The statnet development team is an collaborative interdisciplinary group of facu
 
 ***
 
-***
-
 <br><br>
 
-<img align="right" width="95" height="95" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/Skype.jpg"> 
+<img align="right" width="95" height="95" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/Skye.jpg"> 
 
 **Skye Bender-deMoll** has research interests in the social transmission of information and culture in everyday life. His program SoNIA provides innovative tools for visualizing dynamic networks. His prototype packages, rSonia and dynamicnetwork, bring that facility to statnet.
 
@@ -55,8 +56,6 @@ The statnet development team is an collaborative interdisciplinary group of facu
 ***
 
 
-***
-
 <br><br>
 
 <img align="right" width="80" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/Pavel_2011.jpg"> 
@@ -67,15 +66,3 @@ The statnet development team is an collaborative interdisciplinary group of facu
 
 ***
 
-
-***
-
-<br><br>
-
-<img align="right" width="80" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/Pavel_2011.jpg"> 
-
-**Pavel Krivitsky** is a Research Associate in the Department of Statistics. His research is primarily in modeling, analysis, and simulation of social networks. He wrote much of the latentnet packages, and is extending the dynamic network modeling facilities in statnet. He is also known as the rapper MCMC.
-
-<br><br>
-
-***
