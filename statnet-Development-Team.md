@@ -2,8 +2,8 @@ The `statnet` development team is an collaborative interdisciplinary group of fa
 
 Multiple funding sources (listed below) have and continue to support this project. 
 
+## About Us
 
-***
 <img align="right" width="95" height="120" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/morris.jpg"> 
 
 **Martina Morris** is a Professor of Sociology and Statistics at the University of Washington, and director of the Sociobehavioral and Prevention Research Core of the UW CFAR. Her research interests include the demographic epidemiology of HIV, trends in earnings inequality, and innovative statistical methodology for demographic research.
@@ -25,7 +25,7 @@ Multiple funding sources (listed below) have and continue to support this projec
 <br><br>
 
 ***
-<br><br>
+
 
 <img align="right" width="95" height="115" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/butts.jpg"> 
 
@@ -35,8 +35,6 @@ Multiple funding sources (listed below) have and continue to support this projec
 
 ***
 
-<br><br>
-
 <img align="right" width="95" height="115" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/goodreau.jpg"> 
 
 **Steven M. Goodreau** is an Associate Professor in the Department of Anthropology. His research interests lie in understanding human infectious disease dynamics through the use of social network analysis, statistical demography, and population genetics.
@@ -45,7 +43,7 @@ Multiple funding sources (listed below) have and continue to support this projec
 
 ***
 
-<br><br>
+
 
 <img align="right" width="95" height="95" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/Skye.jpg"> 
 
@@ -55,8 +53,6 @@ Multiple funding sources (listed below) have and continue to support this projec
 
 ***
 
-
-<br><br>
 
 <img align="right" width="80" border="1" src="https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/Pavel_2011.jpg"> 
 
