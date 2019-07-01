@@ -15,3 +15,6 @@
 - [FAQ](FAQ)
 - [License and attribution](Citing)
 - [How can I contribute?](Contribute)
+
+***
+- [About Us](statnet-Development-Team)
