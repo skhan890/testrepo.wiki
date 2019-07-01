@@ -1,4 +1,4 @@
-The statnet development team is an collaborative interdisciplinary group of faculty from several universities. We have worked together since 2000 developing the software tools for `statnet`. 
+The `statnet` development team is an collaborative interdisciplinary group of faculty from several universities. We have worked together since 2000 developing the software tools for `statnet`. 
 
 Multiple funding sources (listed below) have and continue to support this project. 
 
