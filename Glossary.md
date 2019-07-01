@@ -1,4 +1,4 @@
-Markov random graph models	
+
 # General
 
 | Term                            | Definition                                                                                                                                                                                                                                                                                                                      |
