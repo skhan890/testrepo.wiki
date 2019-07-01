@@ -14,3 +14,4 @@
 
 - [FAQ](FAQ)
 - [License and attribution](Citing)
+- [How can I contribute?](Contribute)
