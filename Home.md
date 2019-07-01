@@ -47,5 +47,4 @@ called from the R command line [http://www.r-project.org](http://www.r-project.o
 Network Modeling Group Meeting at University of Washington
 ----------------------------------------------------------
 
-\[<https://statnet.csde.washington.edu/trac/wiki/NMG> NMG Meeting
-Agenda\]
+*   [NMG Meeting Agenda](https://statnet.csde.washington.edu/trac/wiki/NMG)
