@@ -1,31 +1,30 @@
 Frequently Asked Questions
 ==========================
 
-Where do I go if I have questions about statnet?
+Where do I go if I have questions about `statnet`?
 ------------------------------------------------
 
 The best way to contact us with questions, comments or suggestions is
-through the statnet users group listserv. You can use the listserv to:
+through the `statnet` users group listserv. You can use the listserv to:
 
--   get help from the statnet development team (and other users)
+-   get help from the `statnet` development team (and other users)
 -   post questions, comments and ideas to other users
--   be informed about statnet updates
+-   be informed about `statnet` updates
 -   learn about bugs (and bug fixes)
 
 To post and receive messages from this listserv, you need to join the
-statnet users group.
+`statnet` users group.
 
-How do I join the statnet users group?
+How do I join the `statnet` users group?
 --------------------------------------
 
-Instructions are at:
-\[<https://mailman.u.washington.edu/mailman/listinfo/statnet_help>\]
+Instructions are at: https://mailman.u.washington.edu/mailman/listinfo/statnet_help
 
 Once you have joined the group, you can post your questions and comments
-to \'\'\'statnet\_help at u.washington.edu\'\'\'
+to statnet_help at u.washington.edu
 
 A full list of all messages posted to this list is available at
-\[<http://mailman.u.washington.edu/pipermail/statnet_help/>\]
+http://mailman.u.washington.edu/pipermail/statnet_help.
 
 FAQs with online responses
 --------------------------
