@@ -43,8 +43,8 @@ There are two papers that provide the technical details:
 Some other less technical resources on how to think about interpreting
 the coefficients:
 
--   [Notes on interpretation ](https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/gwtermsNotes.txt)
+-   [Notes on interpretation ](https://raw.githubusercontent.com/skhan890/testrepo/master/attachments/docs/gwtermsNotes.txt)
 
--   [Excel worksheet for gwdegree (referenced in the notes above)](https://github.com/skhan890/testrepo/blob/master/attachments/GWDegree.xlsx?raw=true)
+-   [Excel worksheet for gwdegree (referenced in the notes above)](https://github.com/skhan890/testrepo/blob/master/attachments/docs/GWDegree.xlsx?raw=true)
 
--    [Examples illustrating gwesp](https://github.com/skhan890/testrepo/blob/master/attachments/gwespInterpretation.pdf)
+-    [Examples illustrating gwesp](https://github.com/skhan890/testrepo/blob/master/attachments/docs/gwespInterpretation.pdf)
