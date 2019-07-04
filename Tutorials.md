@@ -20,3 +20,5 @@ network data, Dynamic network visualization, and others.
 
 **Network Modeling for Epidemics**
 We teach a week long workshop on using the statnet tools for modeling epidemics on dynamic networks (stochastic network epidemic models). The materials from the most recent workshop can be found online [here.](http://statnet.github.io/nme)
+
+### [Archive of previous workshop materials](https://github.com/skhan890/testrepo/tree/master/attachments/statnet-wiki)
